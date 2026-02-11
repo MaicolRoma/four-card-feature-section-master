@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+:root{
+    --font-poppins: 'Poppins', sans-serif;
+}
+/* --------------------- */
+
+body{
+    /* height: 120dvh; */
+    background: #FAFAFA;
+    font-family: var(--font-poppins);
+
+}
+#container{
+    display: grid;
+    height: 100%;
+    padding: 1rem;
+    grid-template-rows: repeat(3, auto);
+}
+#text-principal{
+    height: min-content;
+}
+/* -----------------Titles */
+.text-1{
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin-bottom: 1rem;
+    word-spacing: 0.2rem;
+    text-align: center;
+}
+#text-special{
+    color: hsl(233, 26%, 24%);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+.text-2{
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+
+
+
+
+/* -------------------Cards */
+#cards{
+    display: grid;
+    grid-template-rows: repeat(4, auto);
+    row-gap: 1.4rem;
+}
+.card{
+    padding: 1rem;
+    border-radius: 4px;
+    background-color:hsl(0, 0%, 100%);
+}
+
+.card p{
+margin-bottom: 12px;
+
+}
+.card-1{
+    
+    border-top: 4px solid hsl(180, 62%, 55%);
+    box-shadow: 0px 4px 6px hsla(210, 6%, 44%, 0.438);
+
+}
+.card-2{
+    border-top: 4px solid hsl(0, 78%, 62%);
+    box-shadow: 0px 4px 6px hsla(210, 6%, 44%, 0.438);
+}
+.card-3{
+    border-top: 4px solid hsl(34, 97%, 64%);
+    box-shadow: 0px 4px 6px hsla(210, 6%, 44%, 0.438);
+}
+.card-4{
+    border-top: 4px solid hsl(212, 86%, 64%);
+    box-shadow: 0px 4px 6px hsla(210, 6%, 44%, 0.438);
+}
+
+/* ---------Box img */
+
+.box-img{
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 1rem;
+}
+
+/* ------------Desktop */
+    @media screen and (min-width: 1024px){
+        
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* height: 100vh; */
+        }
+
+     #text-principal{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+    }
+    #text-principal .text-1{
+        width: 30%;
+    }
+    #text-principal .text-2{
+        width: 38%;
+    }
+
+        #container{
+            grid-template-columns: 1fr;
+            grid-template-rows:repeat(2, auto);
+            
+                
+            
+            }
+            #cards{
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(2, 2fr);
+                column-gap: -2.5rem;
+                row-gap: 2rem;
+                justify-items: center;
+                justify-self: center;
+            
+            }
+            .card{
+                width: 83%;
+                height: 50%;
+            }
+            .card-1{
+                
+                grid-column: 1/2;
+                grid-row: 1/3;
+                align-self: center;
+                justify-self: flex-end;
+               
+            }
+            .card-2{
+                
+                grid-column: 2/3;
+                height: 99%;
+                align-self: flex-end;
+                
+            }
+            .card-3{
+               
+                grid-column: 2/3;
+                align-self: flex-start;
+                 height: 99%;
+            }
+            .card-4{
+                
+                grid-column: 3/4;
+                grid-row: 1/3;
+                align-self: center;
+                justify-self: flex-start;
+            }
+    }
