@@ -95,73 +95,104 @@ margin-bottom: 12px;
 /* ------------Desktop */
     @media screen and (min-width: 1024px){
         
-        body{
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            /* height: 100vh; */
-        }
+       body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 
-     #text-principal{
-        display: flex;
-        flex-direction: column;
-        text-align: center;
-        justify-content: center;
-        align-items: center;
-    }
-    #text-principal .text-1{
-        width: 30%;
-    }
-    #text-principal .text-2{
-        width: 38%;
-    }
+    align-items: center;
+  }
 
-        #container{
-            grid-template-columns: 1fr;
-            grid-template-rows:repeat(2, auto);
-            
-                
-            
-            }
-            #cards{
-                grid-template-columns: repeat(3, 1fr);
-                grid-template-rows: repeat(2, 2fr);
-                column-gap: -2.5rem;
-                row-gap: 2rem;
-                justify-items: center;
-                justify-self: center;
-            
-            }
-            .card{
-                width: 83%;
-                height: 50%;
-            }
-            .card-1{
-                
-                grid-column: 1/2;
-                grid-row: 1/3;
-                align-self: center;
-                justify-self: flex-end;
-               
-            }
-            .card-2{
-                
-                grid-column: 2/3;
-                height: 99%;
-                align-self: flex-end;
-                
-            }
-            .card-3{
-               
-                grid-column: 2/3;
-                align-self: flex-start;
-                 height: 99%;
-            }
-            .card-4{
-                
-                grid-column: 3/4;
-                grid-row: 1/3;
-                align-self: center;
-                justify-self: flex-start;
-            }
+  /* -----------------------Text - */
+  #text-principal {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+  }
+  #text-principal .text-1 {
+    width: 40%;
+    color: hsl(212, 6%, 44%);
+    font-weight: 200;
+    font-size: 2rem;
+  }
+  #text-special{
+    font-size: 2rem;
+    color: hsl(234, 12%, 34%);
+    font-weight: 600;
+}
+  #text-principal .text-2 {
+    width: 38%;
+    color: hsl(212, 6%, 44%);
+    font-weight: 400;
+  }
+
+  #container {
+    display: flex;
+    flex-direction: column;
+
+    /*---------------------Cards---------  */
+  }
+  #cards {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    column-gap: 1rem;
+    row-gap: 2rem;
+    justify-items: center;
+    justify-self: center;
+  }
+  .card {
+    width: 90%;
+    box-shadow: 0 15px 30px hsla(193, 97%, 31%, 0.12);
+    padding: 2rem;
+  }
+  .card h2 {
+    color: hsl(234, 12%, 34%);
+    margin-bottom: 0.2rem;
+  }
+  .card p {
+    color: hsl(212, 6%, 44%);
+    font-weight: 400;
+    margin-bottom: 1rem;
+  }
+
+.box-img{
+    margin-top: 2rem;
+}
+/* -----------------items card */
+  .card-1 {
+    grid-column: 1/2;
+    grid-row: 1/3;
+    align-self: center;
+    justify-self: flex-end;
+    height: 16rem;
+  }
+  .card-2 {
+    grid-column: 2/3;
+    grid-row: 1/2;
+    align-self: flex-end;
+    height: 17rem;
+  }
+  .card-2 .box-img{
+    margin-top: 3rem;
+}
+  .card-3 {
+    grid-column: 2/3;
+    grid-row: 2/3;
+    align-self: flex-start;
+    height: 17rem;
+
+  }
+  .card-3 .box-img{
+    margin-top: 3rem;
+}
+  .card-4 {
+    grid-column: 3/4;
+    grid-row: 1/3;
+    align-self: center;
+    justify-self: flex-start;
+    height: 16rem;
+  }
+
     }
